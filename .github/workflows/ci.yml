@@ -40,7 +40,7 @@ jobs:
           chmod 777 "$RUNNER_TEMP/trivy-cache"
           docker save sharedauth-quality:local -o "$RUNNER_TEMP/quality.tar"
           chmod 644 "$RUNNER_TEMP/quality.tar"
-          docker compose -f .github/docker-compose.yml run --rm trivy \
+          docker compose -f ci/docker-compose.yml run --rm trivy \
             --cache-dir /tmp/trivy-cache \
             image --input /varredura/quality.tar \
                   --scanners vuln \

@@ -192,8 +192,6 @@ testes e auditoria sem instalar ferramentas no Windows:
 ```
 
 O script roda os passos listados em `scripts/quality.passos` (build, lint e
-testes, auditoria). Rode-o completo antes de cada commit: é essa verificação
-que vale, e o commit vai direto ao `main`, sem PR. A CI roda depois de cada push e repete o build
-sem cache semanalmente, só como aviso; ela reprova dependências com CVEs
+testes, auditoria). Rode-o completo antes do commit. Aguarde a CI do PR antes do merge. A CI também repete o build semanal sem cache e ela reprova dependências com CVEs
 conhecidas ou achados HIGH/CRITICAL do Trivy. O Dependabot chega por PR; o
 merge é manual.

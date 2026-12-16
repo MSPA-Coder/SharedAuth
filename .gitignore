@@ -67,3 +67,14 @@ Thumbs.db
 # Este projeto e uma biblioteca: nao tem `instance/`, `backups/` nem `logs/`,
 # entao as secoes correspondentes dos irmaos nao aparecem aqui. Se algum dia
 # passar a ter, copie-as de `MegaSena/.gitignore`.
+
+# Proteção local
+!.env.*.example
+*.key
+*.pem
+*.pfx
+*.p12
+*.dump
+*.sqlite3
+*.sqlite3-*
+*.local.json
